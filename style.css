@@ -1,13 +1,77 @@
+/* Custom Fonts */
+
+@font-face {
+    font-family: "Cinzel";
+    src: url("assets/fonts/cinzel/Cinzel-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Cinzel";
+    src: url("assets/fonts/cinzel/Cinzel-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Glacial Indifference";
+    src: url("assets/fonts/glacial-indifference/GlacialIndifference-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Glacial Indifference";
+    src: url("assets/fonts/glacial-indifference/GlacialIndifference-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* Design Variables*/
+
+:root {
+    --color-primary: #30332b;
+    --color-secondary: #777861;
+    --color-background: #faf7ef;
+    --color-text-light: #f5eedc;
+    --color-text-dark: #292923;
+    --color-accent: #d4b66b;
+
+    --font-body: "Glacial Indifference", Arial, sans-serif;
+    --font-heading: "Cinzel", Georgia, serif;
+}
+
+
+/* Global Styles */
+
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-text-dark);
+    font-family: var(--font-body);
+    line-height: 1.5;
 }
 
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+}
+
+
+
+/* Header and Navigation */
+
 .site-header {
-    background-color: #30332b;
+    background-color: var(--color-primary);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -29,5 +93,5 @@ body {
 
 .site-header nav a {
     text-decoration: none;
-    color: #f5eedc;
+    color: var(--color-text-light);
 }
