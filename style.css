@@ -38,10 +38,13 @@
 :root {
     --color-primary: #30332b;
     --color-secondary: #777861;
+    --color-secondary-dark: #62634f;
     --color-background: #faf7ef;
+    --color-background-alt: #eeeadf;
     --color-text-light: #f5eedc;
     --color-text-dark: #292923;
     --color-accent: #d4b66b;
+    --color-border: #ddd7c9;
 
     --font-body: "Glacial Indifference", Arial, sans-serif;
     --font-heading: "Cinzel", Georgia, serif;
@@ -83,6 +86,15 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--color-text-light);
     text-decoration: none;
     font-weight: bold;
+}
+
+.section-eyebrow {
+    font-size: 0.875rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin: 0 0 12px;
+    color: var(--color-secondary-dark);
 }
 
 
@@ -153,4 +165,65 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 1.125rem;
     line-height: 1.6;
     margin: 0 0 24px;
+}
+
+
+/* About Section */
+
+.about {
+    background-color: var(--color-background-alt);
+    padding: 64px 0;
+    text-align: center;
+}
+
+.about h2,
+.offerings h2 {
+    font-size: 2.25rem;
+    line-height: 1.2;
+    margin: 0 0 20px;
+    color: var(--color-primary);
+}
+
+.about-description {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+
+/* Offerings Section */
+
+.offerings {
+    padding: 64px 0;
+    text-align: center;
+    background-color: var(--color-background);
+}
+
+.offerings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.feature-card {
+    background-color: var(--color-background-alt);
+    padding: 32px 24px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid var(--color-border);
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    margin: 0 0 12px;
+    color: var(--color-primary);
+}
+
+.feature-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
 }
